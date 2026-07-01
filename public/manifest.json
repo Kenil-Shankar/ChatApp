@@ -1,0 +1,8 @@
+{
+  "name": "NovaChat",
+  "short_name": "NovaChat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712"
+}
